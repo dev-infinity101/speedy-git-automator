@@ -77,7 +77,7 @@ func main() {
 		fmt.Println()
 	}
 
-	fmt.Println("👋 Thanks for using Git Automator!")
+	fmt.Println("👋 Thanks for using Speedy Git Automator!")
 }
 
 func (ga *GitAutomator) initialize() error {
